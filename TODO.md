@@ -3,5 +3,6 @@
 - ffmpeg wasm
   - build smaller port (default one is 24MB)
   - support passing wasm binary
+  - deploy faster CDN than netlify
 - better ui
   - use existing library (e.g. material ui)
