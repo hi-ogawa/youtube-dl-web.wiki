@@ -6,3 +6,4 @@
   - deploy faster CDN than netlify
 - better ui
   - use existing library (e.g. material ui)
+- web share target
