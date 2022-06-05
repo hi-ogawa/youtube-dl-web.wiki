@@ -1,9 +1,0 @@
-- youtube proxy
-- media binary proxy
-- ffmpeg wasm
-  - build smaller port (default one is 24MB) (after gzip, 8MB)
-  - support passing wasm binary
-  - deploy faster CDN than netlify
-- better ui
-  - use existing library (e.g. material ui)
-- web share target
